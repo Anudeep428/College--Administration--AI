@@ -1,0 +1,245 @@
+{
+  "description": "Pre-prepared questions and answers a new student (and parents) commonly ask about Geethanjali Institute of Science and Technology (GIST). Served instantly for zero-lag responses.",
+  "faq": [
+    {
+      "id": "faq_001",
+      "category": "General",
+      "question": "What is GIST college? Tell me about Geethanjali Institute of Science and Technology.",
+      "answer": "Geethanjali Institute of Science and Technology (GIST) is a private, self-financed, co-educational engineering college established in 2008 by the Ushodaya Educational Society, Nellore. It is a UGC-autonomous institution affiliated to Jawaharlal Nehru Technological University Anantapur (JNTUA), Ananthapuramu. GIST is approved by AICTE, New Delhi, recognized under Section 2(f) & 12(B) of the UGC Act, 1956, and accredited by NAAC with 'A' Grade (Cycle I). It is located at Gangavaram (V), Kovur (M), S.P.S.R. Nellore District, Andhra Pradesh."
+    },
+    {
+      "id": "faq_002",
+      "category": "General",
+      "question": "When was GIST established and who manages it?",
+      "answer": "GIST was established in the year 2008. It is managed by the Ushodaya Educational Society, Nellore."
+    },
+    {
+      "id": "faq_003",
+      "category": "General",
+      "question": "Is GIST autonomous and which university is it affiliated to?",
+      "answer": "Yes. GIST is a UGC-autonomous institution — autonomous status was conferred by the UGC for 10 years (2022–23 to 2031–32). It is affiliated to Jawaharlal Nehru Technological University Anantapur (JNTUA), Ananthapuramu."
+    },
+    {
+      "id": "faq_004",
+      "category": "Accreditation",
+      "question": "Is GIST NAAC accredited and what grade does it have?",
+      "answer": "Yes. GIST is NAAC accredited with 'A' Grade (Cycle I)."
+    },
+    {
+      "id": "faq_005",
+      "category": "Accreditation",
+      "question": "Which programmes of GIST are NBA accredited?",
+      "answer": "GIST has NBA accreditation for its B.Tech programmes in Electronics and Communication Engineering (ECE), Electrical and Electronics Engineering (EEE), and Mechanical Engineering (ME)."
+    },
+    {
+      "id": "faq_006",
+      "category": "Accreditation",
+      "question": "Is GIST approved by AICTE and UGC?",
+      "answer": "Yes. GIST is approved by AICTE, New Delhi, and recognized under Section 2(f) & 12(B) of the UGC Act, 1956. It also holds UGC-autonomous status for 10 years (2022–23 to 2031–32)."
+    },
+    {
+      "id": "faq_007",
+      "category": "Contact",
+      "question": "Where is GIST located? What is the full address?",
+      "answer": "GIST is located at: 3rd Mile, Nellore–Bombay Highway, Gangavaram (V), Kovur (M), S.P.S.R. Nellore District, Andhra Pradesh – 524137, India."
+    },
+    {
+      "id": "faq_008",
+      "category": "Contact",
+      "question": "What is the phone number of GIST college?",
+      "answer": "GIST phone numbers: General / Maps listed: 099125 66220 (+91-9912566220). Administration / Admission Office: 9912445846."
+    },
+    {
+      "id": "faq_009",
+      "category": "Contact",
+      "question": "What is the email address and official website of GIST?",
+      "answer": "Official emails: geethanjali@gist.edu.in (General / RTI) and principal@gist.edu.in (Principal). Official website: http://gist.edu.in/"
+    },
+    {
+      "id": "faq_010",
+      "category": "Contact",
+      "question": "What is the AP EAPCET counselling code for GIST?",
+      "answer": "The AP EAPCET counselling code for GIST is GTNN."
+    },
+    {
+      "id": "faq_011",
+      "category": "Timings",
+      "question": "What are the college timings and working hours of GIST?",
+      "answer": "General campus hours (per Google Maps listing): Monday to Saturday, 9:00 AM – 5:00 PM; Sunday closed. Official college office hours (per GIST RTI): 9:30 AM – 5:00 PM. Class timings: 9:30 AM – 4:30 PM. Library timings: 8:30 AM – 5:30 PM."
+    },
+    {
+      "id": "faq_012",
+      "category": "Timings",
+      "question": "What are the library timings and holidays at GIST?",
+      "answer": "Library timings are 8:30 AM – 5:30 PM. The college is closed on Sundays, public holidays declared by the Government of Andhra Pradesh, and any other days declared by the Principal."
+    },
+    {
+      "id": "faq_013",
+      "category": "Courses",
+      "question": "What B.Tech courses are offered at GIST?",
+      "answer": "GIST offers B.Tech (4 years, full time) in: Computer Science and Engineering (CSE), Electronics and Communication Engineering (ECE), Artificial Intelligence & Machine Learning (CSM), Artificial Intelligence & Data Science (AID), Electrical and Electronics Engineering (EEE), Civil Engineering (CE), and Mechanical Engineering (ME). Other specializations listed on portals / prior years include Cyber Security (CSC) and Data Science (CSD)."
+    },
+    {
+      "id": "faq_014",
+      "category": "Courses",
+      "question": "What is the sanctioned intake / number of seats for each B.Tech branch at GIST for 2025–26?",
+      "answer": "B.Tech sanctioned intake for 2025–26: Computer Science and Engineering (CSE) — 462 seats (336 Category-A / 126 Category-B); Electronics and Communication Engineering (ECE) — 198 seats (144 Cat-A / 54 Cat-B); Artificial Intelligence & Machine Learning (CSM) — 132 seats (96 Cat-A / 36 Cat-B); Artificial Intelligence & Data Science (AID) — 132 seats (96 Cat-A / 36 Cat-B); Electrical and Electronics Engineering (EEE) — 66 seats (48 Cat-A / 18 Cat-B); Civil Engineering (CE) — 33 seats (24 Cat-A / 9 Cat-B); Mechanical Engineering (ME) — 33 seats (24 Cat-A / 9 Cat-B)."
+    },
+    {
+      "id": "faq_015",
+      "category": "Courses",
+      "question": "Does GIST offer diploma / polytechnic courses?",
+      "answer": "Yes. GIST offers 3-year full-time Diploma programmes in: Civil Engineering (DCE), Mechanical Engineering (DME), Electrical & Electronics Engineering (DEEE), Electronics & Communication Engineering (DECE), and Computer Engineering (DCME)."
+    },
+    {
+      "id": "faq_016",
+      "category": "Courses",
+      "question": "Does GIST offer M.Tech, and what is its annual intake?",
+      "answer": "Yes. GIST offers a 2-year full-time M.Tech programme in Computer Science and Engineering with approximately 18 seats."
+    },
+    {
+      "id": "faq_017",
+      "category": "Fees",
+      "question": "What is the B.Tech tuition fee at GIST for 2025–26?",
+      "answer": "For 2025–26, the B.Tech annual tuition fee for Category A (70% Convenor Quota) is ₹55,200 per year for all branches. For Category B (30% Management / Non-NRI Quota), the annual tuition fee is ₹1,65,600 per year."
+    },
+    {
+      "id": "faq_018",
+      "category": "Fees",
+      "question": "What is the CSE tuition fee for Category A and Category B at GIST?",
+      "answer": "For CSE: Category A (Convenor Quota) annual tuition fee is ₹55,200 for 2025–26 and 2024–25. Category B (Management Quota) annual tuition fee is ₹1,65,600 for 2025–26 and 2024–25. Earlier years: Category A was ₹43,000 (2023–24), ₹38,000 (2019–20 to 2022–23), ₹54,700 (2016–17 to 2018–19), ₹35,000 (2013–14 to 2015–16). Category B was ₹1,29,000 (2023–24), ₹1,14,000 (2022–23), ₹1,14,000 (2021–22)."
+    },
+    {
+      "id": "faq_019",
+      "category": "Fees",
+      "question": "What is the diploma (polytechnic) fee at GIST?",
+      "answer": "For 2021–22 to 2025–26, the diploma annual tuition fee is ₹25,000 per year for all diploma programmes (DCE, DME, DEEE, DECE, DCME). Earlier: ₹25,000 in 2020–21, ₹15,000 in 2018–19 to 2019–20, and ₹15,500 in 2013–14 to 2017–18."
+    },
+    {
+      "id": "faq_020",
+      "category": "Fees",
+      "question": "What is the total fee for B.Tech (4 years), M.Tech (2 years) and Diploma (3 years) at GIST?",
+      "answer": "Estimated total course fees: B.Tech (4 Years Total) approximately ₹2.12 Lakhs – ₹2.60 Lakhs depending on specialization and additional fees; M.Tech (2 Years Total) approximately ₹1.14 Lakhs; Diploma / Polytechnic (3 Years Total) approximately ₹75,000 – ₹1.05 Lakhs (based on ₹25,000 per year official tuition)."
+    },
+    {
+      "id": "faq_021",
+      "category": "Fees",
+      "question": "What was the B.Tech fee in previous years (old fee structure) at GIST?",
+      "answer": "Historical Category A (Convenor Quota) B.Tech annual tuition for CSE/ECE/EEE/ME/Civil: 2025–26 ₹55,200, 2024–25 ₹55,200, 2023–24 ₹43,000, 2019–20 to 2022–23 ₹38,000, 2016–17 to 2018–19 ₹54,700, 2013–14 to 2015–16 ₹35,000. Category B (Management) varied by branch and year — for example CSE was ₹1,29,000 (2023–24), ₹1,14,000 (2022–23) and ₹1,14,000 (2021–22); Civil/ME was ₹75,000 (2023–24), ₹40,000 (2022–23) and ₹38,000 (2021–22)."
+    },
+    {
+      "id": "faq_022",
+      "category": "Admissions",
+      "question": "What are the B.Tech admission requirements and eligibility criteria for first year at GIST?",
+      "answer": "For B.Tech first year: a pass in 10+2 with Physics, Chemistry, and Mathematics (PCM) and at least 45% aggregate. 70% of seats (Category A) are filled through APSCHE state counselling based on AP EAPCET rank (Counselling Code: GTNN); 30% of seats (Category B) are filled directly at the college under Management Quota."
+    },
+    {
+      "id": "faq_023",
+      "category": "Admissions",
+      "question": "How do I apply for admission to GIST through AP EAPCET?",
+      "answer": "Category A (70% seats) admission is through APSCHE state counselling based on your AP EAPCET rank. Use the GIST counselling code GTNN during counselling. Category B (30% seats) admission is done directly at the college under Management Quota. For admission queries, contact the Administration / Admission Office at 9912445846 or email geethanjali@gist.edu.in."
+    },
+    {
+      "id": "faq_024",
+      "category": "Admissions",
+      "question": "Is there lateral entry admission into the second year of B.Tech at GIST?",
+      "answer": "Yes. B.Tech Lateral Entry (direct into second year) is available for diploma holders through AP ECET counselling, against 10% additional seats over the sanctioned intake."
+    },
+    {
+      "id": "faq_025",
+      "category": "Admissions",
+      "question": "How do I get diploma / polytechnic admission at GIST?",
+      "answer": "Diploma / Polytechnic admissions at GIST are based on 10th standard and AP POLYCET."
+    },
+    {
+      "id": "faq_026",
+      "category": "Leadership",
+      "question": "Who is the principal of GIST?",
+      "answer": "The Principal of GIST is Dr. D. Srinivas, Ph.D., F.I.E. He is also the Public Information Officer (PIO). Email: principal@gist.edu.in."
+    },
+    {
+      "id": "faq_027",
+      "category": "Leadership",
+      "question": "Who is the director and secretary of GIST?",
+      "answer": "The Director of GIST is Prof. Dr. G. Subba Rao. The Secretary & Correspondent is Sri N. Sudhakar Reddy."
+    },
+    {
+      "id": "faq_028",
+      "category": "Leadership",
+      "question": "Who are the Heads of Departments (HODs) at GIST?",
+      "answer": "HODs at GIST: CSE — Dr. V. Sireesha (Professor); ECE — Dr. SK. Mahaboob Basha (Professor); EEE — Dr. TNVLN Kumar (Professor); Mechanical Engineering — Dr. T. Sunil Kumar (Professor); Science & Humanities (S&H) — Dr. Mohana Kishore Perugu (Professor); Civil Engineering Asst. HOD — Ms. V. Prathima (Asst. Prof.)."
+    },
+    {
+      "id": "faq_029",
+      "category": "Leadership",
+      "question": "Who are the RTI officers / Public Information Officers at GIST?",
+      "answer": "RTI / Public Information Officers at GIST: Principal & Public Information Officer (PIO) — Dr. D. Srinivas, Ph.D., F.I.E.; Assistant Public Information Officer (APIO) — Dr. P. Babu (Associate Professor), Mobile: 9989041346; Administrative Officer & APIO — Mr. P. Suresh Kumar, Mobile: 9912445846."
+    },
+    {
+      "id": "faq_030",
+      "category": "Placements",
+      "question": "What is the highest placement package at GIST?",
+      "answer": "The highest placement package at GIST in recent seasons is approximately ₹7 LPA. The average / typical package range is approximately ₹3 LPA – ₹5 LPA."
+    },
+    {
+      "id": "faq_031",
+      "category": "Placements",
+      "question": "Which companies visit GIST for placements?",
+      "answer": "Top recruiters at GIST include TCS (Digital & Ninja), Infosys, Wipro, Accenture, IBM, Tech Mahindra, and Hyundai Motors."
+    },
+    {
+      "id": "faq_032",
+      "category": "Placements",
+      "question": "What is the average placement package at GIST?",
+      "answer": "The average / typical placement package range at GIST is approximately ₹3 LPA – ₹5 LPA, with the highest package reaching approximately ₹7 LPA in recent seasons."
+    },
+    {
+      "id": "faq_033",
+      "category": "Facilities",
+      "question": "Does GIST have hostels?",
+      "answer": "Yes. GIST has separate on-campus hostel facilities for boys and girls."
+    },
+    {
+      "id": "faq_034",
+      "category": "Facilities",
+      "question": "Does GIST provide college transport / buses?",
+      "answer": "Yes. GIST operates college buses connecting the campus to Nellore city and surrounding areas."
+    },
+    {
+      "id": "faq_035",
+      "category": "Facilities",
+      "question": "What campus facilities and infrastructure are available at GIST?",
+      "answer": "GIST campus facilities include: Wi-Fi-enabled campus, smart classrooms, a well-stocked library, ATAL Incubation Centre (in partnership with the Atal Innovation Mission, Govt. of India), separate hostels for boys and girls, college transport buses, auditorium, gym, medical facilities, campus security, sports facilities, and Divyangjan-friendly infrastructure."
+    },
+    {
+      "id": "faq_036",
+      "category": "General",
+      "question": "Tell me about GIST college in short.",
+      "answer": "GIST (Geethanjali Institute of Science and Technology), established in 2008 at Gangavaram, Kovur, Nellore, is a UGC-autonomous engineering college affiliated to JNTUA, approved by AICTE, NAAC 'A' Grade (Cycle I), with NBA accreditation for ECE, EEE and ME. It offers B.Tech, Diploma and M.Tech programmes. AP EAPCET code: GTNN. Contact: 099125 66220 / 9912445846, geethanjali@gist.edu.in, http://gist.edu.in/"
+    },
+    {
+      "id": "faq_037",
+      "category": "Admissions",
+      "question": "How many total B.Tech seats are there at GIST?",
+      "answer": "Total B.Tech sanctioned intake at GIST for 2025–26 is 1056 seats across seven branches (CSE 462, ECE 198, CSM 132, AID 132, EEE 66, CE 33, ME 33). Seats are split into Category A (70% Convenor Quota) and Category B (30% Management Quota)."
+    },
+    {
+      "id": "faq_038",
+      "category": "Fees",
+      "question": "What is the Category B management quota fee at GIST?",
+      "answer": "For 2025–26 and 2024–25, Category B (Management Quota) annual tuition for all branches is ₹1,65,600 per year. In 2023–24 it varied: CSE/CSM/ECE ₹1,29,000, EEE ₹1,00,000, Civil/ME ₹75,000. Student should verify the latest fee with the college office."
+    },
+    {
+      "id": "faq_039",
+      "category": "General",
+      "question": "How can I contact GIST for admission or general enquiries?",
+      "answer": "Contact GIST: Administration / Admission Office — 9912445846; General / Maps listed — 099125 66220 (+91-9912566220); Email — geethanjali@gist.edu.in or principal@gist.edu.in; Address — 3rd Mile, Nellore–Bombay Highway, Gangavaram (V), Kovur (M), S.P.S.R. Nellore District, Andhra Pradesh – 524137; Website — http://gist.edu.in/"
+    },
+    {
+      "id": "faq_040",
+      "category": "Courses",
+      "question": "What are the new AI & Data Science courses at GIST?",
+      "answer": "GIST offers Artificial Intelligence & Machine Learning (CSM) with 132 seats (96 Cat-A / 36 Cat-B) and Artificial Intelligence & Data Science (AID) with 132 seats (96 Cat-A / 36 Cat-B) for 2025–26. Prior-year specializations also listed Cyber Security (CSC) and Data Science (CSD)."
+    }
+  ]
+}

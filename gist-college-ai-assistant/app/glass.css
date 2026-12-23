@@ -1,0 +1,152 @@
+/* GIST AI Assistant — dark glass visual layer.
+   Theme tokens live in .streamlit/config.toml; this file adds the ambient
+   gradient and the translucent glass surfaces the UI is built around. */
+
+.stApp {
+  background:
+    radial-gradient(1000px 620px at 8% -8%, rgba(99, 102, 241, 0.34), transparent 62%),
+    radial-gradient(900px 560px at 100% 4%, rgba(168, 85, 247, 0.24), transparent 60%),
+    radial-gradient(820px 620px at 50% 112%, rgba(56, 189, 248, 0.18), transparent 62%),
+    linear-gradient(180deg, #070b18 0%, #090f20 48%, #050810 100%);
+  background-attachment: fixed;
+}
+
+/* Let the ambient gradient run edge to edge behind the header and chat dock */
+header[data-testid="stHeader"] {
+  background: transparent;
+}
+[data-testid="stBottom"] > div {
+  background: transparent !important;
+}
+
+/* ---------- Hero banner ---------- */
+.st-key-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(120deg, rgba(99, 102, 241, 0.28), rgba(139, 92, 246, 0.14) 48%, rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(165, 180, 252, 0.22);
+  border-radius: 24px;
+  padding: 1rem 1.35rem;
+  box-shadow: 0 24px 60px -32px rgba(79, 70, 229, 0.95), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+}
+.st-key-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(199, 210, 254, 0.95), transparent);
+}
+
+/* ---------- Welcome card ---------- */
+.st-key-welcome_card {
+  position: relative;
+  overflow: hidden;
+  margin-top: 0.4rem;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03) 55%, rgba(129, 140, 248, 0.08));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 28px;
+  padding: 2.2rem 2rem 1.9rem;
+  box-shadow: 0 30px 80px -40px rgba(2, 6, 23, 0.95), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+}
+.st-key-welcome_card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 12%;
+  right: 12%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(165, 180, 252, 0.9), transparent);
+}
+
+/* Glowing assistant emblem (doubled class beats the layout block's own flex rules) */
+.st-key-welcome_orb.st-key-welcome_orb {
+  width: 58px;
+  height: 58px;
+  min-height: 58px;
+  margin: 0 auto 0.35rem auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border-radius: 19px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed 58%, #c026d3);
+  box-shadow: 0 14px 36px -10px rgba(124, 58, 237, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.st-key-welcome_orb.st-key-welcome_orb p {
+  margin: 0;
+  font-size: 27px;
+  line-height: 1;
+  color: #ffffff;
+}
+.st-key-welcome_orb.st-key-welcome_orb [data-testid="stMarkdownContainer"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Suggestion pills ---------- */
+.st-key-suggestions button {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.13) !important;
+  color: #e0e6ff !important;
+  backdrop-filter: blur(10px);
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+.st-key-suggestions button:hover {
+  background: rgba(129, 140, 248, 0.22) !important;
+  border-color: rgba(165, 180, 252, 0.6) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -14px rgba(99, 102, 241, 0.9);
+}
+
+/* ---------- Chat bubbles ---------- */
+[class*="st-key-msg_"] {
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.025));
+  box-shadow: 0 22px 55px -36px rgba(2, 6, 23, 0.95), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  padding: 0.3rem 0.95rem 0.55rem 0.95rem;
+}
+[class*="st-key-msg_user_"] {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.36), rgba(139, 92, 246, 0.2));
+  border-color: rgba(165, 180, 252, 0.34);
+}
+[class*="st-key-msg_"] [data-testid="stChatMessage"] {
+  background: transparent;
+}
+
+/* ---------- Chat input ---------- */
+.st-key-chat_input {
+  background: rgba(15, 22, 44, 0.72) !important;
+  border: 1px solid rgba(129, 140, 248, 0.34) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 20px 55px -24px rgba(2, 6, 23, 0.95), 0 0 0 1px rgba(255, 255, 255, 0.03) inset !important;
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+}
+
+/* ---------- Sidebar brand card + new chat button ---------- */
+.st-key-side_brand {
+  background: linear-gradient(140deg, rgba(99, 102, 241, 0.24), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 0.9rem 1rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+.st-key-new_chat button {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed) !important;
+  border: 1px solid rgba(165, 180, 252, 0.45) !important;
+  color: #ffffff !important;
+  box-shadow: 0 14px 30px -14px rgba(99, 102, 241, 0.9);
+}
+.st-key-new_chat button:hover {
+  filter: brightness(1.08);
+  border-color: rgba(199, 210, 254, 0.7) !important;
+}

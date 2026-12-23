@@ -1,0 +1,15 @@
+# GIST College Administration AI Assistant — requirements
+
+# UI
+streamlit>=1.32.0
+
+# Retrieval (fast TF-IDF, no model download needed)
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# HTTP (for optional Gemini / OpenAI LLM backends)
+requests>=2.31.0
+
+# Optional: local LLM backend
+# ollama>=0.1.7
+# openai>=1.40.0
